@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ABC College of Engineering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ABC College of Engineering</h1>
+    <p>Department of Computer Science</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Our Department</h2>
+    <img src="images/college.jpg" alt="College Campus">
+    <p>
+        The Department of Computer Science provides quality education
+        in software development, data science, and emerging technologies.
+    </p>
+</section>
+
+<section id="courses">
+    <h2>Courses Offered</h2>
+
+    <!-- LIST -->
+    <ul>
+        <li>B.E Computer Science</li>
+        <li>M.E Computer Science</li>
+        <li>Ph.D Computer Science</li>
+    </ul>
+
+    <!-- TABLE -->
+    <table>
+        <tr>
+            <th>Course</th>
+            <th>Duration</th>
+        </tr>
+        <tr>
+            <td>B.E CSE</td>
+            <td>4 Years</td>
+        </tr>
+        <tr>
+            <td>M.E CSE</td>
+            <td>2 Years</td>
+        </tr>
+    </table>
+</section>
+
+<section id="facilities">
+    <h2>Facilities</h2>
+
+    <!-- AUDIO -->
+    <p>College Introduction Audio:</p>
+    <audio controls>
+        <source src="media/intro.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- VIDEO -->
+    <p>Campus Tour Video:</p>
+    <video controls width="400">
+        <source src="media/campus.mp4" type="video/mp4">
+    </video>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <!-- FORM -->
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message"></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 ABC College of Engineering</p>
+</footer>
+
+</body>
+</html>
